@@ -1,44 +1,45 @@
-# Customer Churn Prediction
+# Customer Churn Prediction App
 
 ## 📌 Project Overview
-This project predicts whether a telecom customer will churn using Machine Learning models.
+This Machine Learning project predicts whether a telecom customer is likely to churn or stay.
+
+The project uses Logistic Regression and a Streamlit web application for interactive predictions.
 
 ---
 
-## 🚀 Technologies Used
+## 🚀 Features
+- Customer churn prediction
+- Interactive Streamlit web app
+- Risk score/confidence prediction
+- Auto-calculation of total charges
+- Input visualization chart
+- User-friendly interface
+
+---
+
+## 🛠 Technologies Used
 - Python
 - Pandas
 - NumPy
-- Matplotlib
-- Seaborn
 - Scikit-learn
+- Streamlit
+- Machine Learning
 
 ---
 
-## 📊 Project Workflow
-1. Data Cleaning
-2. Exploratory Data Analysis (EDA)
-3. Feature Encoding
-4. Logistic Regression
-5. Random Forest Classifier
-6. Feature Importance Analysis
-7. ROC Curve Evaluation
+## 📊 Machine Learning Workflow
+- Data Cleaning
+- Feature Selection
+- Train-Test Split
+- Logistic Regression
+- Model Evaluation
+- Model Deployment
 
 ---
 
-## 🎯 Results
-- Achieved around 80% prediction accuracy
-- Identified key churn factors:
-  - Contract Type
-  - Tenure
-  - Monthly Charges
+## 📷 App Preview
 
----
-
-## 📷 Project Screenshots
-
-### Customer Churn Count
-![Churn Count](images/churn_count.png)
+![App Screenshot](images/app.png)
 
 ---
 
@@ -50,8 +51,37 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run Jupyter Notebook:
+Run Streamlit app:
 
 ```bash
-python -m notebook
+python -m streamlit run app.py
 ```
+
+---
+
+## 📂 Project Structure
+
+```text
+Customer-Churn-Prediction/
+│
+├── data/
+├── images/
+├── app.py
+├── model.pkl
+├── churn_prediction.ipynb
+├── README.md
+└── requirements.txt
+```
+
+---
+
+## 🎯 Prediction Output
+- Customer Will Churn
+- Customer Will Stay
+
+with confidence/risk score.
+
+---
+
+## 👨‍💻 Author
+Neel Parmar
